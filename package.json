@@ -2,8 +2,8 @@
   "name": "docs",
   "version": "0.0.0",
   "scripts": {
-    "start": "node initiate && docusaurus start",
-    "build": "node initiate && docusaurus build",
+    "start": "node initiate && node initiate && docusaurus start",
+    "build": "node initiate && node initiate && docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
